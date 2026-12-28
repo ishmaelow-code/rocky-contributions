@@ -1,6 +1,6 @@
 {
  "title": "Rocky Course II",
- "updated": "2026-11-25T08:22:05.687Z",
+ "updated": "2026-12-28T03:18:52.006Z",
  "members": [
   {
    "id": 1,
@@ -610,6 +610,13 @@
    "amount": null,
    "status": "Not paid",
    "rating": "Below Average / Fair"
+  },
+  {
+   "id": 88,
+   "name": "Vivian Peprah",
+   "amount": null,
+   "status": "Not paid",
+   "rating": ""
   }
  ],
  "expenditure": 3018,
